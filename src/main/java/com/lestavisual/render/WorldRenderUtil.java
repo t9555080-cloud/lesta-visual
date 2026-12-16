@@ -50,7 +50,7 @@ public class WorldRenderUtil {
         RenderSystem.enableBlend();
         RenderSystem.defaultBlendFunc();
         RenderSystem.disableDepthTest();
-        RenderSystem.setShader(GameRenderer::getPositionColorProgram);
+       RenderSystem.setShader(ShaderProgramKeys.POSITION_COLOR);
 
         Matrix4f mat = matrices.peek().getPositionMatrix();
         Tessellator tessellator = Tessellator.getInstance();
