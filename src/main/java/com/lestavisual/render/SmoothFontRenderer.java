@@ -59,7 +59,7 @@ public class SmoothFontRenderer {
             StringBuilder sb = new StringBuilder();
             for (char c = 32; c <= 126; c++) sb.append(c);
             for (char c = 0x0400; c <= 0x045F; c++) sb.append(c);
-            sb.append("•|[]()+-=%:.,/\!?<>_@#$^&*~№«»—–");
+           sb.append("•|[]()+-=%:.,/\\\\!?<>_@#$^&*~№«»—–");
             String charset = sb.toString();
 
             Font font = pickModernFont(fontStyle, fontSizePx);
