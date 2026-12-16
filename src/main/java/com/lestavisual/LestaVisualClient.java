@@ -50,7 +50,7 @@ public class LestaVisualClient implements ClientModInitializer {
             if (client.world != null) {
                 AmbienceModule amb = ModuleManager.getModule(AmbienceModule.class);
                 if (amb != null && amb.isEnabled()) {
-                    client.world.setTimeOfDay(amb.getCustomTimeOfDay());
+                    client.world.setTime(client.world.getTime(), amb.getCustomTimeOfDay(), false);
                 }
             }
         });
