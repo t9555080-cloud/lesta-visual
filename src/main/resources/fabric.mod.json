@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "lestavisual",
+  "version": "${version}",
+  "name": "Lesta Visual",
+  "description": "Lesta Visual v6.0 — 3D керамбит в руке, точный поворот 3D-моделей за головой и телом, встроенный звук удара и Modern Glass UI.",
+  "authors": ["Lesta Visual"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.lestavisual.LestaVisualClient"
+    ]
+  },
+  "mixins": [
+    "lestavisual.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
