@@ -150,7 +150,7 @@ public class MeleeModule extends Module {
         Vec3d look = mc.player.getRotationVec(1.0f).normalize();
         Vec3d eye = mc.player.getEyePos();
 
-        return mc.world.getEntities().getAll().stream()
+       return java.util.stream.StreamSupport.stream(mc.world.getEntities().spliterator(), false)
                 .filter(e -> e instanceof LivingEntity)
                 .filter(e -> e != mc.player)
                 .filter(Entity::isAlive)
