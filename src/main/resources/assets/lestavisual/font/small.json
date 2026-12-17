@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "lestavisual:ui_regular.ttf",
+      "shift": [0.0, 0.8],
+      "size": 8.5,
+      "oversample": 4.0
+    }
+  ]
+}
